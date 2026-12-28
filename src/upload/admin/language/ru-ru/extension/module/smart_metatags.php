@@ -1,0 +1,21 @@
+<?php
+$_['heading_title'] = 'Smart SEO — Метатеги';
+$_['text_edit'] = 'Настройки';
+$_['text_enabled'] = 'Включено';
+$_['text_disabled'] = 'Отключено';
+$_['text_home'] = 'Главная';
+$_['text_extension'] = 'Расширения';
+$_['text_help'] = 'Генерируются только пустые метатеги. Заполненные поля не изменяются, результаты не сохраняются в БД. {h1} — поле meta_h1 (если есть), иначе название.';
+$_['text_product'] = 'Товары';
+$_['text_category'] = 'Категории';
+$_['text_variable_h1'] = '{h1} — итоговый H1';
+$_['text_variable_name'] = '{name} — название товара или категории';
+$_['text_success'] = 'Настройки Smart SEO сохранены!';
+$_['entry_status'] = 'Статус';
+$_['entry_title'] = 'Маска Meta Title';
+$_['entry_description'] = 'Маска Meta Description';
+$_['button_save'] = 'Сохранить';
+$_['button_cancel'] = 'Отмена';
+$_['error_permission'] = 'Недостаточно прав для изменения Smart SEO!';
+$_['error_length'] = 'Маска слишком длинная (не более %d символов).';
+$_['error_mask'] = 'Неверная маска: допускаются только {h1} и {name}, без HTML и незакрытых скобок.';
