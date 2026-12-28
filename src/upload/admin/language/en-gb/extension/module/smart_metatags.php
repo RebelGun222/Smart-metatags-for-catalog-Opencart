@@ -1,0 +1,21 @@
+<?php
+$_['heading_title'] = 'Smart SEO — Meta Tags';
+$_['text_edit'] = 'Settings';
+$_['text_enabled'] = 'Enabled';
+$_['text_disabled'] = 'Disabled';
+$_['text_home'] = 'Home';
+$_['text_extension'] = 'Extensions';
+$_['text_help'] = 'Only empty meta fields are generated. Existing fields are never overwritten or saved to the database. {h1} uses meta_h1 if available, otherwise the name.';
+$_['text_product'] = 'Products';
+$_['text_category'] = 'Categories';
+$_['text_variable_h1'] = '{h1} — effective H1';
+$_['text_variable_name'] = '{name} — product/category name';
+$_['text_success'] = 'Success: Smart SEO settings saved!';
+$_['entry_status'] = 'Status';
+$_['entry_title'] = 'Meta Title mask';
+$_['entry_description'] = 'Meta Description mask';
+$_['button_save'] = 'Save';
+$_['button_cancel'] = 'Cancel';
+$_['error_permission'] = 'Warning: You do not have permission to modify Smart SEO!';
+$_['error_length'] = 'Mask is too long (maximum %d characters).';
+$_['error_mask'] = 'Invalid mask: use only {h1} and {name}, without HTML or unmatched braces.';
